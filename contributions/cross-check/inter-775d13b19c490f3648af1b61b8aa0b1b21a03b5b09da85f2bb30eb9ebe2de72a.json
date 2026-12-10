@@ -1,0 +1,58 @@
+{
+  "mission": "cross-check",
+  "unit": "inter-775d13b19c490f3648af1b61b8aa0b1b21a03b5b09da85f2bb30eb9ebe2de72a",
+  "conclusion": "garder-distinct",
+  "text": "Conserver les deux dispositions et leur rang. Dans L. 6323-17, remplacer seulement « un niveau déterminé par décret » par « un niveau déterminé par décret (voir D. 6321-1) ». Conserver intégralement le reste de L. 6323-17 et D. 6321-1, notamment les renvois à L. 6321-1 et L. 6321-3 ainsi que la référence au CECRL. Le niveau réglementaire actuellement visé est A2 au minimum; il ne constitue pas un niveau préalable exigé du salarié. Le renvoi explicite répond à la question sans transférer le seuil dans la loi.",
+  "sources": [
+    {
+      "article_id": "LEGIARTI000049049390",
+      "analysis": "Version du 28 janvier 2024, sans note dans le corpus. Le régime ordinaire exige une demande pour la formation CPF pendant le travail; le silence dans le délai réglementaire vaut acceptation. Le régime spécial vise les salariés allophones signataires du contrat de L. 413-2 CESEDA, choisissant une formation FLE financée par le CPF, au moins partiellement sur le temps de travail, visant le niveau réglementaire. L'absence est de droit dans la limite de durée fixée par décret en Conseil d'État. Le dernier alinéa conserve les modalités réglementaires propres aux salariés de L. 7221-1 et aux salariés des particuliers employeurs de L. 421-1 CASF."
+    },
+    {
+      "article_id": "LEGIARTI000050925052",
+      "analysis": "Version du 1er janvier 2025, sans note dans le corpus. Le décret fixe l'objectif de diplôme ou certification attestant une maîtrise au moins A2 du CECRL (recommandation CM/Rec(2008)7 du 2 juillet 2008) pour les actions des trois articles L. 6321-1, L. 6321-3 et L. 6323-17. Il ne subordonne pas toutes ces actions à la signature du contrat d'intégration, au CPF ou au temps de travail. A2 est un minimum, non un maximum. Le renvoi explicite préserve cette portée et le rang réglementaire."
+    }
+  ],
+  "cases": [
+    {
+      "kind": "nominal",
+      "article_ids": [
+        "LEGIARTI000049049390",
+        "LEGIARTI000050925052"
+      ],
+      "facts": "En 2026, un salarié allophone d'une entreprise, signataire du contrat de L. 413-2 CESEDA, choisit une formation FLE financée par CPF visant une certification A2, dont dix heures pendant son travail; il demande l'absence selon les modalités applicables, sans avoir consommé le plafond réglementaire.",
+      "source_outcome": "L'autorisation est de droit dans la limite réglementaire: le niveau visé satisfait D. 6321-1 et les conditions du deuxième alinéa de L. 6323-17 sont remplies.",
+      "draft_outcome": "Même droit à l'absence; le renvoi explicite permet d'identifier le seuil A2 sans déplacer les autres conditions."
+    },
+    {
+      "kind": "exception",
+      "article_ids": [
+        "LEGIARTI000049049390",
+        "LEGIARTI000050925052"
+      ],
+      "facts": "Même salarié et mêmes modalités, mais la formation vise uniquement une certification A1.",
+      "source_outcome": "A1 ne satisfait pas D. 6321-1. Le droit spécial à l'absence ne s'applique pas; si la formation est par ailleurs éligible au CPF, le régime ordinaire de demande demeure.",
+      "draft_outcome": "Même absence de droit automatique; le renvoi conserve le seuil et le régime ordinaire."
+    },
+    {
+      "kind": "limite",
+      "article_ids": [
+        "LEGIARTI000049049390",
+        "LEGIARTI000050925052"
+      ],
+      "facts": "Même situation nominale mais la certification visée est B1.",
+      "source_outcome": "B1 dépasse A2 et satisfait le seuil; l'autorisation reste de droit dans la limite réglementaire.",
+      "draft_outcome": "Même résultat car D. 6321-1 reste inchangé et vise un minimum."
+    },
+    {
+      "kind": "exception",
+      "article_ids": [
+        "LEGIARTI000049049390",
+        "LEGIARTI000050925052"
+      ],
+      "facts": "Un salarié allophone non signataire du contrat de L. 413-2 suit une action de formation relevant de L. 6321-1 à l'initiative de l'employeur visant une certification B1, sans mobiliser le CPF.",
+      "source_outcome": "D. 6321-1 couvre cette action et B1 satisfait son objectif. Le droit spécial d'absence de L. 6323-17 ne s'applique pas.",
+      "draft_outcome": "Même résultat: la conservation séparée du décret empêche d'étendre les conditions propres au CPF aux actions de L. 6321-1 ou L. 6321-3."
+    }
+  ]
+}
