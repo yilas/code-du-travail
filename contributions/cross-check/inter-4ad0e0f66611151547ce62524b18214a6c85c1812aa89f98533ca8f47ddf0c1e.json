@@ -1,0 +1,55 @@
+{
+  "mission": "cross-check",
+  "unit": "inter-4ad0e0f66611151547ce62524b18214a6c85c1812aa89f98533ca8f47ddf0c1e",
+  "conclusion": "garder-distinct",
+  "text": "Regroupement testé et rejeté : « Le versement du revenu de remplacement compris dans le service public de l’emploi est assuré par France Travail au titre du service de l’allocation d’assurance et de l’allocation des travailleurs indépendants, pour le compte de l’organisme gestionnaire du régime d’assurance chômage. » Cette rédaction, si elle remplace la mention générale du versement et la règle spéciale de service des allocations, réduit indûment le périmètre et le mandat du payeur. Le service des deux allocations visées à L. 5427-1 constitue une mise en œuvre de la mission générale de L. 5311-1, non sa définition exhaustive. Conserver L. 5311-1 comme règle générale, L. 5312-1 I 4° comme attribution institutionnelle distinguant les comptes, et L. 5427-1 comme règle spéciale du régime d’assurance chômage, avec leurs autres dispositions et notes inchangées. Un renvoi explicatif peut rapprocher les textes sans les identifier.",
+  "sources": [
+    {
+      "article_id": "LEGIARTI000018767028",
+      "analysis": "L. 5311-1, version depuis le 1er mai 2008, sans note substantielle : énumère les missions et composantes du service public de l’emploi, sans désigner exclusivement un payeur, un régime ou un mandant. Le revenu de remplacement est une catégorie plus large que l’allocation d’assurance. Le texte ne crée pas par lui-même de droit individuel à une allocation. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018767028"
+    },
+    {
+      "article_id": "LEGIARTI000048600544",
+      "analysis": "L. 5427-1, version du 1er janvier 2024 au 1er janvier 2028 exclu, abrogation différée ; note : V de l’article 6 de la loi 2023-1196, entrée en vigueur le 1er janvier 2024. Les signataires de l’accord L. 5422-20 choisissent un organisme gestionnaire privé ; France Travail (renvoi L. 5312-1) sert les allocations d’assurance et des travailleurs indépendants pour son compte. Gestion, service et recouvrement des contributions L. 5422-9 et L. 5422-11 sont distincts. Les dérogations a, b, d, e, f au recouvrement ordinaire et le c abrogé ne modifient pas le mandat de service des allocations ; conserver intégralement ces règles, leurs catégories et renvois, notamment règlement 883/2004, L. 5424-20 et organismes sociaux. Ne pas extrapoler cette version à partir du 1er janvier 2028. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048600544"
+    },
+    {
+      "article_id": "LEGIARTI000053606086",
+      "analysis": "L. 5312-1, version du corpus depuis le 1er janvier 2025 : I 4° attribue à France Travail le service des deux allocations pour le compte du gestionnaire et celui des allocations de solidarité et autres aides énumérées pour le compte de l’État. Le I 4° bis distingue la suppression du revenu de remplacement et les pénalités ; I 7° prévoit des missions propres pour les allocations d’engagement jeune et ponctuelle. Le II concerne le réseau pour l’emploi ; la censure constitutionnelle au II 3° n’affecte pas le I 4°. La note de la loi 2023-1196, art. 6 V, fixe l’entrée en vigueur générale de sa rédaction au 1er janvier 2024, sauf II 7° b à date fixée par décret au plus tard le 1er janvier 2025 ; cette réserve ne porte pas sur le service des allocations. La note ne signifie pas que toute la version de 2025 était applicable en 2024. Les autres missions et renvois restent inchangés. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053606086"
+    }
+  ],
+  "cases": [
+    {
+      "kind": "nominal",
+      "article_ids": [
+        "LEGIARTI000018767028",
+        "LEGIARTI000048600544",
+        "LEGIARTI000053606086"
+      ],
+      "facts": "En décembre 2026, un ancien salarié remplit toutes les conditions de l’allocation d’assurance chômage et son droit est ouvert. Il demande qui assure son paiement et pour quel compte.",
+      "source_outcome": "Le versement relève du service public de l’emploi (L. 5311-1). France Travail sert l’allocation pour le compte de l’organisme gestionnaire privé désigné par les signataires (L. 5427-1 et L. 5312-1 I 4°).",
+      "draft_outcome": "Même payeur et même mandant pour cette allocation d’assurance ; le regroupement ne change pas cette issue."
+    },
+    {
+      "kind": "exception",
+      "article_ids": [
+        "LEGIARTI000018767028",
+        "LEGIARTI000048600544",
+        "LEGIARTI000053606086"
+      ],
+      "facts": "En décembre 2026, une demandeuse d’emploi ayant épuisé ses droits à l’assurance remplit toutes les conditions de l’allocation de solidarité spécifique (ASS), et son droit est ouvert. Elle ne bénéficie ni de l’allocation d’assurance ni de celle des travailleurs indépendants.",
+      "source_outcome": "Le versement de ce revenu de remplacement reste dans la mission générale (L. 5311-1). L. 5312-1 I 4° confie le service des allocations de solidarité de la section 1 du chapitre III à France Travail pour le compte de l’État ; L. 5427-1 ne régit pas ce paiement. L. 5423-1 identifie l’ASS dans cette section.",
+      "draft_outcome": "Le regroupement testé limite la mission de versement aux deux allocations servies pour le compte du gestionnaire. L’ASS serait exclue de cette définition générale ou attribuée à tort au compte du gestionnaire ; même si le I 4° était conservé, il subsisterait une discordance avec la mission générale ainsi réduite. La règle générale et la règle spéciale doivent rester distinctes."
+    },
+    {
+      "kind": "exception",
+      "article_ids": [
+        "LEGIARTI000018767028",
+        "LEGIARTI000048600544",
+        "LEGIARTI000053606086"
+      ],
+      "facts": "En décembre 2026, un employeur doit des contributions d’assurance chômage au titre de salariés engagés temporairement dans la production cinématographique dont l’activité bénéficie de l’aménagement de L. 5424-20 ; un salarié de cette catégorie a également un droit ouvert à l’allocation d’assurance.",
+      "source_outcome": "France Travail recouvre ces contributions pour le compte du gestionnaire par dérogation e de L. 5427-1 et sert séparément l’allocation pour son compte en vertu de L. 5427-1 et L. 5312-1 I 4°. L. 5311-1 vise le versement du revenu, pas cette dérogation de recouvrement.",
+      "draft_outcome": "La phrase testée conserve le service de l’allocation mais ne rend pas compte du recouvrement dérogatoire ; il faut préserver cette disposition spéciale indépendamment de la mission générale."
+    }
+  ]
+}
